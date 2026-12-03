@@ -1,0 +1,1 @@
+Place the approved original AR IT & Cloud Solutions logo here before launch. The current site uses a temporary text monogram in the header/footer; update the brand markup in each HTML page to point to your exact logo file.
