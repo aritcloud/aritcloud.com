@@ -3,7 +3,7 @@
 // for example "https://formspree.io/f/abcdwxyz". While it is empty, the form
 // opens the visitor's email app with the message filled in.
 var FORM_ENDPOINT = "";
-var CONTACT_EMAIL = "hello@aritcloud.com";
+var CONTACT_EMAIL = "hploffice365@gmail.com";
 
 (function () {
   var form = document.getElementById("contact-form");
